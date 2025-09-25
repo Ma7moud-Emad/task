@@ -9,7 +9,6 @@ export function initTheme() {
         console.warn("Theme toggle elements not found");
         return;
     }
-
     // Function to apply theme
     function applyTheme(theme) {
         const html = document.documentElement;
@@ -17,13 +16,13 @@ export function initTheme() {
         if (theme === "dark") {
             html.classList.add("dark");
             localStorage.setItem("theme", "dark");
-            themeIconLight.classList.add("hidden");
-            themeIconDark.classList.remove("hidden");
+            themeIconLight.classList.remove("hidden");
+            themeIconDark.classList.add("hidden");
         } else {
             html.classList.remove("dark");
             localStorage.setItem("theme", "light");
-            themeIconLight.classList.remove("hidden");
-            themeIconDark.classList.add("hidden");
+            themeIconLight.classList.add("hidden");
+            themeIconDark.classList.remove("hidden");
         }
 
         // Dispatch event for other components to listen to

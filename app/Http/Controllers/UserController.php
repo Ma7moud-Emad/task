@@ -9,12 +9,12 @@ class UserController extends Controller
     public function index()
     {
         $users = [
-            ['name' => 'Alice Johnson', 'email' => 'alice@example.com'],
-            ['name' => 'Bob Smith', 'email' => 'bob@example.com'],
-            ['name' => 'Carol Davis', 'email' => 'carol@example.com'],
-            ['name' => 'David Wilson', 'email' => 'david@example.com'],
+            ['name' => __('messages.ahmed'), 'email' => 'ahmed@example.com'],
+            ['name' => __('messages.noh'), 'email' => 'noh@example.com'],
+            ['name' => __('messages.reda'), 'email' => 'reda@example.com'],
+            ['name' => __('messages.saeed'), 'email' => 'saeed@example.com'],
+            ['name' => __('messages.mahmoud'), 'email' => 'mahmoud@example.com'],
         ];
-
         return view('users', compact('users'));
     }
 
